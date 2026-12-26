@@ -1,0 +1,26 @@
+Title: WorkMate Corp Employee Leave Policy (Demonstration Policy)
+Document ID: POL-HR-001
+Category: HR
+Notice: This is a fictional demonstration policy created for WorkMate AI portfolio testing and does not represent actual company regulations.
+
+1. Purpose and Scope
+Section 1.1: This policy defines the annual leave entitlements, request procedures, approval workflows, and exceptions for all full-time employees of WorkMate Corp.
+Section 1.2: Part-time contractors and external vendors are not eligible for paid leave under this policy unless explicitly stated in their service contract.
+
+2. Leave Categories and Annual Entitlements
+Section 2.1 (Casual Leave): Full-time employees receive 12 days of Casual Leave (CL) per calendar year, credited at 1 day per month. Up to 3 unused Casual Leave days may be carried forward to the next year; remaining unused days lapse on December 31.
+Section 2.2 (Sick Leave): Full-time employees receive 8 days of Sick Leave (SL) per calendar year. Sick Leave cannot be encashed or carried forward. A medical certificate from a registered practitioner is required for Sick Leave exceeding 2 consecutive working days.
+Section 2.3 (Earned Leave): Full-time employees accrue 15 days of Earned Leave (EL) per year after completing their 90-day probation period. Earned Leave may be accumulated up to a maximum cap of 45 days.
+
+3. Eligibility and Probation Rules
+Section 3.1: Employees on probation (first 90 days of employment) are eligible for Casual Leave and Sick Leave on a pro-rata basis, but cannot avail Earned Leave until probation is successfully completed.
+Section 3.2: Parental leave (26 weeks maternity leave, 2 weeks paternity leave) is available to employees who have completed at least 80 working days in the preceding 12 months.
+
+4. Application Procedure and Approval Requirements
+Section 4.1: All planned Casual Leave and Earned Leave requests must be submitted in the HR portal at least 3 working days in advance for 1-2 day absences, and 10 working days in advance for absences of 3 or more consecutive days.
+Section 4.2: Direct reporting managers must approve or reject leave requests within 2 business days. Leave exceeding 10 consecutive working days also requires secondary sign-off from the Department Head.
+Section 4.3: For unplanned Sick Leave or emergencies, the employee must notify their manager via email or Slack before 10:00 AM on the first day of absence and log the request in the HR portal within 48 hours of returning.
+
+5. Exceptions and Unpaid Leave
+Section 5.1: If an employee has exhausted all paid leave balances, they may apply for Leave Without Pay (LWP) for up to 15 days with written approval from both their Manager and HR Business Partner.
+Section 5.2: Bereavement Leave of up to 5 paid working days is granted outside standard leave balances in the event of an immediate family loss.

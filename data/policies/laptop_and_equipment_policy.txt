@@ -1,0 +1,24 @@
+Title: WorkMate Corp Laptop and IT Equipment Policy (Demonstration Policy)
+Document ID: POL-IT-002
+Category: IT
+Notice: This is a fictional demonstration policy created for WorkMate AI portfolio testing and does not represent actual company regulations.
+
+1. Hardware Provisioning and Eligibility
+Section 1.1: Every full-time employee is issued one primary corporate laptop (standard 16GB RAM business ultrabook, or 32GB RAM developer workstation for Engineering and Data Science roles) on their joining date.
+Section 1.2: Standard peripherals (one external monitor, keyboard, mouse, and headset) are provided upon request through the IT Asset Portal after onboarding.
+
+2. Refresh Cycle and Upgrades
+Section 2.1: Corporate laptops are eligible for a standard hardware refresh every 36 months (3 years) from the original issue date.
+Section 2.2: Mid-cycle hardware upgrades (e.g., RAM or storage expansion) are approved only if the employee's manager and IT Lead certify that current hardware bottlenecks project delivery.
+
+3. Care, Loss, and Damage Procedures
+Section 3.1: Employees are responsible for safeguarding assigned IT assets. Stickers, permanent markings, or unauthorized hardware modifications are prohibited.
+Section 3.2: If a corporate laptop is lost or stolen, the employee must file a police report within 24 hours and immediately raise a High-Priority IT Security ticket so IT can remotely wipe and lock the device.
+Section 3.3: Accidental hardware damage is covered by corporate warranty; however, repeated negligence (more than two incidents in 12 months) may require Department Head review.
+
+4. Return of Equipment Upon Separation
+Section 4.1: Upon resignation or termination, all company-owned laptops, badges, and peripherals must be returned to IT Operations on or before the employee's final working day.
+Section 4.2: Remote employees outside office cities receive a prepaid insured courier kit from IT Operations 5 business days before their last working day.
+
+5. Exceptions
+Section 5.1: Personal devices (BYOD) may not be used for primary engineering or HR data processing unless enrolled in Mobile Device Management (MDM) with written IT Director approval.

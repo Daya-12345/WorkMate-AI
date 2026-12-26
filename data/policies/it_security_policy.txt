@@ -1,0 +1,24 @@
+Title: WorkMate Corp IT Security and Acceptable Use Policy (Demonstration Policy)
+Document ID: POL-IT-001
+Category: IT
+Notice: This is a fictional demonstration policy created for WorkMate AI portfolio testing and does not represent actual company regulations.
+
+1. Purpose and Scope
+Section 1.1: This policy establishes mandatory information security controls for all WorkMate Corp employees, contractors, and systems to protect corporate data, customer information, and IT infrastructure.
+
+2. Authentication, Passwords, and MFA
+Section 2.1: Multi-Factor Authentication (MFA) is mandatory for all corporate accounts, including SSO, email, VPN, Git repositories, and cloud consoles. Hardware security keys or authenticator apps are permitted; SMS-based MFA is prohibited for privileged accounts.
+Section 2.2: Passwords must be at least 14 characters long, unique per service, and stored in the company-approved password manager. Password sharing is strictly prohibited.
+Section 2.3: Accounts are automatically locked after 5 consecutive failed login attempts and require an IT Helpdesk ticket or self-service SSO reset to unlock.
+
+3. Network, VPN, and Data Protection
+Section 3.1: Accessing internal engineering environments, databases, or HR systems from outside the office requires an active connection to the WorkMate Corporate VPN.
+Section 3.2: Confidential or restricted company data must never be uploaded to unapproved public AI tools, personal cloud storage (e.g., personal Google Drive or Dropbox), or personal email accounts.
+Section 3.3: All corporate laptops must have full-disk encryption (BitLocker on Windows, FileVault on macOS) enabled and auto-lock configured after 5 minutes of inactivity.
+
+4. Software Installation and Incident Reporting
+Section 4.1: Employees may only install software from the approved IT Software Catalog. Installing unauthorized browser extensions, pirated software, or unvetted executables is prohibited.
+Section 4.2: Suspected phishing emails, lost devices, or security incidents must be reported to the IT Security team within 1 hour of discovery by creating an urgent IT support ticket or emailing security@workmate-demo.example.com.
+
+5. Exceptions
+Section 5.1: Temporary exceptions to software or firewall rules require a documented risk assessment and written approval from the Chief Information Security Officer (CISO) for a maximum duration of 90 days.

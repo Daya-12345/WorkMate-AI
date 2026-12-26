@@ -1,0 +1,25 @@
+Title: WorkMate Corp Hybrid and Work From Home (WFH) Policy (Demonstration Policy)
+Document ID: POL-HR-002
+Category: HR
+Notice: This is a fictional demonstration policy created for WorkMate AI portfolio testing and does not represent actual company regulations.
+
+1. Purpose and Overview
+Section 1.1: WorkMate Corp supports a hybrid work model that balances in-office collaboration with remote flexibility.
+Section 1.2: Standard hybrid employees are expected to work from an assigned office at least 3 days per week (Tuesday, Wednesday, and Thursday are core collaboration days) and may work from home up to 2 days per week.
+
+2. Eligibility Criteria
+Section 2.1: Full-time employees who have completed at least 30 days of onboarding are eligible for the standard 2-day-per-week WFH arrangement.
+Section 2.2: Roles requiring physical on-site presence (such as Facilities, Reception, and Data Center Operations) are not eligible for routine WFH unless approved for special circumstances.
+Section 2.3: Employees on a formal Performance Improvement Plan (PIP) must work on-site 5 days per week for the duration of the PIP.
+
+3. Core Hours and Availability
+Section 3.1: All remote employees must remain available online during core collaboration hours from 10:00 AM to 4:00 PM in their designated office time zone.
+Section 3.2: Employees working from home must use company-approved VPN and collaboration tools (Slack, Zoom, and WorkMate Mail) and attend scheduled video meetings with cameras enabled when requested.
+
+4. Extended WFH and Temporary Remote Work
+Section 4.1: Employees may request temporary full-time WFH for up to 2 consecutive weeks per calendar year (e.g., for family care or travel) by submitting a Remote Work Request at least 7 business days in advance.
+Section 4.2: Requests for temporary WFH up to 2 weeks require Manager approval. Requests exceeding 2 weeks or involving working from outside the employee's home country require both Department Head and HR + IT Security approval due to tax and data-residency compliance.
+
+5. Home Workspace and Ergonomics
+Section 5.1: Employees must maintain a quiet, secure workspace with a reliable broadband internet connection of at least 25 Mbps download speed.
+Section 5.2: Public Wi-Fi networks must not be used for accessing internal company systems without an active corporate VPN tunnel.

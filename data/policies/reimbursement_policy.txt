@@ -1,0 +1,24 @@
+Title: WorkMate Corp Expense and Reimbursement Policy (Demonstration Policy)
+Document ID: POL-HR-003
+Category: HR
+Notice: This is a fictional demonstration policy created for WorkMate AI portfolio testing and does not represent actual company regulations.
+
+1. Purpose and Eligibility
+Section 1.1: This policy governs reimbursement for authorized business travel, home-office setup, internet, and client-related expenses incurred by full-time WorkMate Corp employees.
+Section 1.2: Interns and contractors are eligible for business travel reimbursements only when pre-approved in writing by their sponsoring Department Head.
+
+2. Home-Office and Internet Allowance
+Section 2.1: Eligible hybrid and remote employees may claim a one-time Home-Office Ergonomics Allowance of up to $400 (or equivalent local currency) within their first 6 months of employment for a desk, ergonomic chair, or monitor stand.
+Section 2.2: Employees working hybrid or remote schedules may claim a monthly broadband internet reimbursement of up to $50 per month upon submitting an itemized ISP invoice.
+
+3. Business Travel and Meal Limits
+Section 3.1: Economy-class airfare and standard-tier hotel accommodations (up to $200 per night) must be booked through the corporate travel portal at least 7 days before domestic travel and 14 days before international travel.
+Section 3.2: Daily meal allowances during business travel are capped at $60 per day. Alcohol, personal entertainment, and minibar charges are non-reimbursable.
+
+4. Submission Procedure and Approval
+Section 4.1: All expense claims must be submitted in the Expense Portal within 30 calendar days of the transaction date, accompanied by clear itemized receipts. Claims submitted after 45 days are automatically rejected unless a Finance Director exception is granted.
+Section 4.2: Expenses up to $250 require Manager approval. Expenses above $250 require both Manager and Finance team approval. Approved reimbursements are paid in the next bi-weekly payroll cycle.
+
+5. Non-Reimbursable Items and Exceptions
+Section 5.1: Daily commute expenses between home and the primary assigned office, traffic fines, and personal software subscriptions are not reimbursable.
+Section 5.2: Emergency travel bookings exceeding standard caps require retroactive justification and VP-level approval within 5 business days of return.
